@@ -1,0 +1,17 @@
+var empid = 1001;
+console.log(typeof empid);
+var emobilenumber = 9876543210;
+console.log(typeof mobilenumber);
+var esalary = 234.87;
+console.log(esalary);
+var ename = "kavya";
+console.log(typeof ename);
+var edesign = "developer";
+console.log(typeof edesign);
+var pf;
+console.log(typeof pf);
+var wiproturnover = BigInt("9078987665544678999");
+console.log(typeof wiproturnover);
+var pname = Symbol("LG");
+var pname1 = Symbol("LG");
+console.log(typeof pname);
